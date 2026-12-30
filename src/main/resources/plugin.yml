@@ -1,0 +1,14 @@
+name: StarsAC
+version: 'bate0.1.3'
+main: xin.starsmc.starsac.StarsACPlugin
+authors:
+  - lithium1182
+description: StarsAC AntiCheat, an anti-cheat with 0 bypass rate.
+commands:
+  starsac:
+    description: StarsAC command. /starsac help and /starsac reload.
+    usage: /starsac <help|reload>
+permissions:
+  starsac.admin:
+    description: Allow using /starsac help and /starsac reload.
+    default: op

@@ -1,0 +1,36 @@
+plugins {
+    id 'java'
+}
+
+group = 'xin.starsmc'
+version = 'bate0.1.3'
+
+base {
+    archivesName = 'StarsAC'
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        name = 'SpigotMC'
+        url = uri('https://hub.spigotmc.org/nexus/content/repositories/snapshots/')
+    }
+    maven {
+        name = 'PaperMC'
+        url = uri('https://repo.papermc.io/repository/maven-public/')
+    }
+}
+
+dependencies {
+    compileOnly 'org.spigotmc:spigot-api:1.8-R0.1-SNAPSHOT'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 8
+    options.compilerArgs.add('-Xlint:-options')
+}
+
+processResources {
+    filteringCharset = 'UTF-8'
+}

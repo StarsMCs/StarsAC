@@ -1,0 +1,8 @@
+.gradle/
+build/
+build-tools/
+.gradle-bootstrap/
+.workbuddy/
+testpaper/
+*.iml
+.idea/

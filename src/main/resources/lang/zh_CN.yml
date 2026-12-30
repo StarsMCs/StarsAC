@@ -1,0 +1,15 @@
+kick-message: "&c您的行为异常，有问题请联系管理员。"
+state-on: "开启"
+state-off: "关闭"
+
+help:
+  - "&6========================================"
+  - "&eStarsAC &8(%version%)"
+  - "&f/starsac help &7- 查看帮助信息"
+  - "&f/starsac reload &7- 重新加载配置"
+  - "&6========================================"
+
+reload-success: "&a[StarsAC] 配置与语言文件已重新加载"
+config-error: "&e[StarsAC] 配置文件错误。"
+no-permission: "&c[StarsAC] 你没有权限执行该命令。"
+unknown-command: "&c[StarsAC] 命令不存在"

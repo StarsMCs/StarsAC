@@ -1,0 +1,14 @@
+# 宽松模式，开启后会显著降低误判率，但可能导致绕过率上升。
+lenient-mode: false
+
+# 语言：
+language: zh_CN
+
+# 触发反作弊是否封禁，false则在触发时踢出。
+ban-on-trigger: false
+
+# 踢出命令
+kick-command: "kick %player% %reason%"
+
+# 封禁命令
+ban-command: "ban %player% %reason%"

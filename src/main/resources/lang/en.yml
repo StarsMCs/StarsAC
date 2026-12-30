@@ -1,0 +1,15 @@
+kick-message: "&cYour behavior is abnormal. Please contact an administrator if you have any questions."
+state-on: "ON"
+state-off: "OFF"
+
+help:
+  - "&6========================================"
+  - "&eStarsAC &8(%version%)"
+  - "&f/starsac help &7- View help information"
+  - "&f/starsac reload &7- Reload configuration"
+  - "&6========================================"
+
+reload-success: "&a[StarsAC] Configuration and language files have been reloaded"
+config-error: "&e[StarsAC] Configuration file error."
+no-permission: "&c[StarsAC] You do not have permission to execute this command."
+unknown-command: "&c[StarsAC] Command does not exist"
