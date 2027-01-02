@@ -41,4 +41,4 @@ In lenient mode, all players are exempted, achieving an extremely low false-posi
 
 The output jar is located at `build/libs/StarsAC.jar`.
 
-Note: This anti-cheat is not recommended for use in production mode.
+Note: This plugin is intended for entertainment purposes only and is not recommended for production use.
